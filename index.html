@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Closer — Your AI sales rep that never sleeps.</title>
+  <meta name="description" content="Closer books meetings, qualifies leads, and follows up — automatically. So your team can focus on what matters: closing." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Masthead — newspaper-style header -->
+  <header class="masthead">
+    <div class="masthead__bar">
+      <span class="masthead__edition">Vol. 1 · Issue 014</span>
+      <span class="masthead__date">Wednesday, May 27, 2026</span>
+      <span class="masthead__weather"><span class="dot dot--live"></span> San Francisco · 67°F · clear</span>
+    </div>
+
+    <div class="masthead__main">
+      <div class="masthead__brand">
+        <span class="brand-mark">●</span>
+        <span class="brand-name">Closer</span>
+        <span class="brand-tag">— the daily for sales.</span>
+      </div>
+      <nav class="masthead__nav">
+        <a href="#product">Product</a>
+        <a href="#how">How it works</a>
+        <a href="#customers">Customers</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#desk">The Desk</a>
+      </nav>
+      <div class="masthead__cta">
+        <a href="#" class="link-quiet">Sign in</a>
+        <a href="#" class="btn btn--primary">Start trial →</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Live ticker -->
+  <div class="ticker" aria-label="Live activity">
+    <div class="ticker__track">
+      <span class="ticker__item"><span class="dot dot--live"></span> LIVE</span>
+      <span class="ticker__item">1,247 meetings booked in the last hour</span>
+      <span class="ticker__sep">◆</span>
+      <span class="ticker__item">Closer is replying to <strong>38</strong> leads · 12 languages</span>
+      <span class="ticker__sep">◆</span>
+      <span class="ticker__item">Avg. response time <strong>11.4s</strong></span>
+      <span class="ticker__sep">◆</span>
+      <span class="ticker__item">Pipeline added today <strong>$2.1M</strong></span>
+      <span class="ticker__sep">◆</span>
+      <span class="ticker__item">Closer outperformed human SDRs by <strong>+42%</strong> this week</span>
+      <span class="ticker__sep">◆</span>
+      <!-- duplicated for seamless loop -->
+      <span class="ticker__item"><span class="dot dot--live"></span> LIVE</span>
+      <span class="ticker__item">1,247 meetings booked in the last hour</span>
+      <span class="ticker__sep">◆</span>
+      <span class="ticker__item">Closer is replying to <strong>38</strong> leads · 12 languages</span>
+      <span class="ticker__sep">◆</span>
+      <span class="ticker__item">Avg. response time <strong>11.4s</strong></span>
+      <span class="ticker__sep">◆</span>
+      <span class="ticker__item">Pipeline added today <strong>$2.1M</strong></span>
+      <span class="ticker__sep">◆</span>
+      <span class="ticker__item">Closer outperformed human SDRs by <strong>+42%</strong> this week</span>
+      <span class="ticker__sep">◆</span>
+    </div>
+  </div>
+
+  <!-- Hero -->
+  <main>
+    <section class="hero">
+      <div class="hero__grid">
+        <div class="hero__copy">
+          <p class="eyebrow"><span class="eyebrow__num">№ 01</span> · A new edition · Sales, automated</p>
+
+          <h1 class="hero__headline">
+            Your AI sales rep<br />
+            <em>that never sleeps.</em>
+          </h1>
+
+          <p class="hero__sub">
+            Closer books meetings, qualifies leads, and follows up — automatically. So your team can focus on what matters: <em>closing</em>.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#" class="btn btn--primary">Start free trial →</a>
+            <a href="#" class="btn btn--ghost">Watch demo · 2 min</a>
+          </div>
+
+          <dl class="hero__stats">
+            <div>
+              <dt>Avg. lift in pipeline</dt>
+              <dd>+42<span class="unit">%</span></dd>
+            </div>
+            <div>
+              <dt>Replies sent / day</dt>
+              <dd>11,400</dd>
+            </div>
+            <div>
+              <dt>Cost per booked meeting</dt>
+              <dd><span class="unit">$</span>2.18</dd>
+            </div>
+          </dl>
+        </div>
+
+        <aside class="hero__panel" aria-label="Live activity feed">
+          <div class="panel">
+            <div class="panel__head">
+              <div class="panel__dots">
+                <span class="panel__dot"></span>
+                <span class="panel__dot panel__dot--y"></span>
+                <span class="panel__dot panel__dot--g"></span>
+              </div>
+              <span class="panel__title">closer · operations desk</span>
+              <span class="panel__live"><span class="dot dot--live"></span> live</span>
+            </div>
+
+            <ol class="feed" id="feed">
+              <li class="feed__item">
+                <time>11:14:02</time>
+                <div>
+                  <p><span class="tag tag--lead">LEAD</span> Acme Corp · qualified · BANT 8/10</p>
+                </div>
+              </li>
+              <li class="feed__item">
+                <time>11:14:08</time>
+                <div>
+                  <p>Drafted reply in <em>english</em> · sent</p>
+                </div>
+              </li>
+              <li class="feed__item feed__item--highlight">
+                <time>11:14:21</time>
+                <div>
+                  <p><span class="tag tag--meeting">BOOKED</span> Thu 2:30 PM · Sarah K. · Acme Corp</p>
+                </div>
+              </li>
+              <li class="feed__item">
+                <time>11:14:33</time>
+                <div>
+                  <p><span class="tag tag--lead">LEAD</span> Northbeam · qualified · BANT 9/10</p>
+                </div>
+              </li>
+              <li class="feed__item">
+                <time>11:14:47</time>
+                <div>
+                  <p>Drafted reply in <em>français</em> · sent</p>
+                </div>
+              </li>
+              <li class="feed__item feed__item--highlight">
+                <time>11:15:01</time>
+                <div>
+                  <p><span class="tag tag--meeting">BOOKED</span> Fri 10:00 AM · Anya V. · Stackline</p>
+                </div>
+              </li>
+              <li class="feed__item">
+                <time>11:15:14</time>
+                <div>
+                  <p>Following up · 2nd touch · Loopwave</p>
+                </div>
+              </li>
+            </ol>
+
+            <div class="panel__foot">
+              <span>showing last 7 events</span>
+              <span class="panel__counter"><span id="counter">1,247</span> today</span>
+            </div>
+          </div>
+
+          <p class="panel__caption">A live look inside one customer's operations desk.</p>
+        </aside>
+      </div>
+
+      <div class="rule"></div>
+
+      <!-- Logo cloud — newspaper-style "advertisers" -->
+      <section class="logos">
+        <p class="logos__label">Trusted by sales teams at</p>
+        <ul class="logos__list">
+          <li><span>NORTHBEAM</span></li>
+          <li><span>Loopwave</span></li>
+          <li><span>STACKLINE</span></li>
+          <li><span>Ardent &amp; Co.</span></li>
+          <li><span>FERROCAST</span></li>
+          <li><span>Tideglass</span></li>
+        </ul>
+      </section>
+    </section>
+
+    <!-- ============================================
+         FEATURES — three columns like newspaper articles
+         ============================================ -->
+    <section class="features" id="product">
+      <div class="section__wrap">
+        <header class="section__head">
+          <p class="eyebrow"><span class="eyebrow__num">№ 02</span> · The product</p>
+          <h2 class="section__title">
+            Three things Closer does<br />
+            <em>better than most humans.</em>
+          </h2>
+        </header>
+
+        <div class="features__grid">
+          <article class="feature">
+            <div class="feature__num">01</div>
+            <h3 class="feature__title">Books meetings <em>around the clock.</em></h3>
+            <p class="feature__lede">
+              While you sleep, Closer is replying to leads, finding calendar slots, and booking calls — straight into your team's diary.
+            </p>
+            <ul class="feature__points">
+              <li>Connects to Google, Outlook, iCloud</li>
+              <li>Negotiates timezones in plain English</li>
+              <li>Reschedules without a single human touch</li>
+            </ul>
+            <a href="#" class="feature__more">Read the spec →</a>
+          </article>
+
+          <article class="feature">
+            <div class="feature__num">02</div>
+            <h3 class="feature__title">Qualifies leads <em>in seconds.</em></h3>
+            <p class="feature__lede">
+              BANT, MEDDIC, or your custom criteria. Closer scores every lead before it hits your CRM, so SDRs only see what matters.
+            </p>
+            <ul class="feature__points">
+              <li>Pulls signal from web, LinkedIn, news</li>
+              <li>Custom scoring rubrics you can edit</li>
+              <li>Confidence intervals on every score</li>
+            </ul>
+            <a href="#" class="feature__more">Read the spec →</a>
+          </article>
+
+          <article class="feature">
+            <div class="feature__num">03</div>
+            <h3 class="feature__title">Follows up <em>like a human.</em></h3>
+            <p class="feature__lede">
+              Personalised emails based on real context — funding rounds, hires, mentions, press. Closer never sends the same message twice.
+            </p>
+            <ul class="feature__points">
+              <li>12 languages, your voice and tone</li>
+              <li>A/B tests itself, weekly</li>
+              <li>Knows when <em>not</em> to follow up</li>
+            </ul>
+            <a href="#" class="feature__more">Read the spec →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         HOW IT WORKS — three acts
+         ============================================ -->
+    <section class="howit" id="how">
+      <div class="section__wrap">
+        <header class="section__head section__head--center">
+          <p class="eyebrow"><span class="eyebrow__num">№ 03</span> · How it works</p>
+          <h2 class="section__title">
+            Three acts. <em>Eighteen minutes.</em>
+          </h2>
+          <p class="section__lede">
+            That's the median time from signing up to your first qualified meeting booked.
+          </p>
+        </header>
+
+        <div class="acts">
+          <div class="act">
+            <div class="act__roman">I.</div>
+            <h3 class="act__title">Connect</h3>
+            <p class="act__copy">
+              Plug in your CRM, calendar, and inbox. <em>Takes three minutes.</em> No engineer required. Closer auto-detects your tech stack — Salesforce, HubSpot, Pipedrive, Attio — and configures itself.
+            </p>
+            <div class="act__meta"><span>~ 3 min</span></div>
+          </div>
+
+          <div class="act__divider"><span>·</span></div>
+
+          <div class="act">
+            <div class="act__roman">II.</div>
+            <h3 class="act__title">Train</h3>
+            <p class="act__copy">
+              Upload your playbook, deck, or a recorded sales call. <em>Closer learns your voice</em>, your product, your objection handling. Edit anything. Approve before launch.
+            </p>
+            <div class="act__meta"><span>~ 12 min</span></div>
+          </div>
+
+          <div class="act__divider"><span>·</span></div>
+
+          <div class="act">
+            <div class="act__roman">III.</div>
+            <h3 class="act__title">Launch</h3>
+            <p class="act__copy">
+              Flip the switch. Closer starts working. You watch the meetings roll in — and tweak as you go. <em>Pause anytime.</em> Closer never sends without rules you set.
+            </p>
+            <div class="act__meta"><span>~ 3 min</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         PRODUCT SHOWCASE — centerfold spread
+         ============================================ -->
+    <section class="showcase">
+      <div class="section__wrap">
+        <header class="section__head">
+          <p class="eyebrow"><span class="eyebrow__num">№ 04</span> · The product, in print</p>
+          <h2 class="section__title">
+            One desk. <em>Every signal.</em>
+          </h2>
+        </header>
+
+        <div class="dashboard">
+          <!-- Mock product UI -->
+          <div class="dash">
+            <aside class="dash__nav">
+              <div class="dash__brand">
+                <span class="dot dot--live"></span>
+                <span class="dash__brandname">Closer</span>
+              </div>
+              <ul class="dash__menu">
+                <li class="is-active"><span class="dash__icon">◆</span> Pipeline</li>
+                <li><span class="dash__icon">○</span> Inbox</li>
+                <li><span class="dash__icon">○</span> Calendar</li>
+                <li><span class="dash__icon">○</span> Playbook</li>
+                <li><span class="dash__icon">○</span> Analytics</li>
+                <li><span class="dash__icon">○</span> Team</li>
+              </ul>
+              <div class="dash__usage">
+                <p class="dash__label">This month</p>
+                <p class="dash__usage-val">847 / 1,000</p>
+                <div class="dash__bar"><span style="width: 84.7%"></span></div>
+              </div>
+            </aside>
+
+            <main class="dash__main">
+              <div class="dash__topbar">
+                <div>
+                  <p class="dash__crumb">Pipeline · <strong>All leads</strong></p>
+                  <h4 class="dash__h">142 new leads this week</h4>
+                </div>
+                <div class="dash__filters">
+                  <span class="dash__chip dash__chip--on">Hot (24)</span>
+                  <span class="dash__chip">Warm (61)</span>
+                  <span class="dash__chip">Cold (57)</span>
+                </div>
+              </div>
+
+              <table class="dash__table">
+                <thead>
+                  <tr><th>Lead</th><th>Score</th><th>Status</th><th>Next action</th><th>Value</th></tr>
+                </thead>
+                <tbody>
+                  <tr class="is-hot">
+                    <td><span class="avatar">NB</span> Northbeam<br /><em>Maya Chen · Founder</em></td>
+                    <td><span class="score score--hi">9.4</span></td>
+                    <td>Reply drafted</td>
+                    <td>Send in 2m</td>
+                    <td>$48,000</td>
+                  </tr>
+                  <tr class="is-hot">
+                    <td><span class="avatar">LW</span> Loopwave<br /><em>Marcus Reid · VP Sales</em></td>
+                    <td><span class="score score--hi">9.1</span></td>
+                    <td>Meeting booked</td>
+                    <td>Fri 10:00 AM</td>
+                    <td>$120,000</td>
+                  </tr>
+                  <tr>
+                    <td><span class="avatar">SL</span> Stackline<br /><em>Anya Volkov · CEO</em></td>
+                    <td><span class="score">8.2</span></td>
+                    <td>Awaiting reply</td>
+                    <td>F/up Wed</td>
+                    <td>$76,000</td>
+                  </tr>
+                  <tr>
+                    <td><span class="avatar">AR</span> Ardent &amp; Co.<br /><em>Tom Hayes · Head of GTM</em></td>
+                    <td><span class="score">7.8</span></td>
+                    <td>Qualifying</td>
+                    <td>Auto · 3h</td>
+                    <td>$31,500</td>
+                  </tr>
+                  <tr>
+                    <td><span class="avatar">QM</span> Quantum Mile<br /><em>Jin Kang · Sales Ops</em></td>
+                    <td><span class="score">7.2</span></td>
+                    <td>Re-engaging</td>
+                    <td>Auto · tomorrow</td>
+                    <td>$18,200</td>
+                  </tr>
+                </tbody>
+              </table>
+            </main>
+
+            <aside class="dash__side">
+              <h5 class="dash__sidetitle">Today's calendar</h5>
+              <ul class="dash__cal">
+                <li><time>09:00</time><div><strong>Maya C.</strong><span>Discovery · 30m</span></div></li>
+                <li><time>11:30</time><div><strong>David L.</strong><span>Demo · 45m</span></div></li>
+                <li class="is-now"><time>14:00</time><div><strong>Now</strong><span>You're free</span></div></li>
+                <li><time>14:30</time><div><strong>Sarah K.</strong><span>Discovery · 30m</span></div></li>
+                <li><time>16:00</time><div><strong>Marcus R.</strong><span>Demo · 45m</span></div></li>
+              </ul>
+
+              <div class="dash__quote">
+                <p><em>"Closer booked 14 meetings this week. I booked 2."</em></p>
+                <p class="dash__cite">— Maya, founder</p>
+              </div>
+            </aside>
+          </div>
+
+          <!-- Editorial annotations -->
+          <div class="anno anno--1">
+            <span class="anno__line"></span>
+            <p>Live AI feed,<br /><em>your team can override.</em></p>
+          </div>
+          <div class="anno anno--2">
+            <span class="anno__line"></span>
+            <p>BANT scores<br /><em>with confidence intervals.</em></p>
+          </div>
+          <div class="anno anno--3">
+            <span class="anno__line"></span>
+            <p>Calendar — handled.<br /><em>You just show up.</em></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         TESTIMONIALS — pull quotes, editorial style
+         ============================================ -->
+    <section class="reviews" id="customers">
+      <div class="section__wrap">
+        <header class="section__head">
+          <p class="eyebrow"><span class="eyebrow__num">№ 05</span> · Read the reviews</p>
+          <h2 class="section__title">
+            What the desk is <em>actually saying.</em>
+          </h2>
+        </header>
+
+        <div class="quotes">
+          <figure class="quote">
+            <blockquote>
+              "We replaced two SDRs with Closer. <em>Pipeline grew 40%</em> in a single quarter, and the team finally has time to do the work humans are still better at."
+            </blockquote>
+            <figcaption>
+              <span class="quote__avatar">MC</span>
+              <div>
+                <strong>Maya Chen</strong>
+                <em>Founder &amp; CEO · Northbeam (Series B)</em>
+              </div>
+            </figcaption>
+          </figure>
+
+          <figure class="quote">
+            <blockquote>
+              "Closer books more meetings <em>in a week</em> than my last SDR hire did in a month — and never asks for a raise."
+            </blockquote>
+            <figcaption>
+              <span class="quote__avatar">MR</span>
+              <div>
+                <strong>Marcus Reid</strong>
+                <em>Head of Sales · Loopwave</em>
+              </div>
+            </figcaption>
+          </figure>
+
+          <figure class="quote">
+            <blockquote>
+              "Best $149 we spend each month. <em>Period.</em> It pays for itself by Tuesday."
+            </blockquote>
+            <figcaption>
+              <span class="quote__avatar">AV</span>
+              <div>
+                <strong>Anya Volkov</strong>
+                <em>CEO · Stackline</em>
+              </div>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         PRICING — classified-style table
+         ============================================ -->
+    <section class="pricing" id="pricing">
+      <div class="section__wrap">
+        <header class="section__head section__head--center">
+          <p class="eyebrow"><span class="eyebrow__num">№ 06</span> · Classifieds</p>
+          <h2 class="section__title">
+            Honest prices. <em>No fine print.</em>
+          </h2>
+          <p class="section__lede">
+            Annual billing saves 20%. Cancel anytime — we'll be sad but won't make it weird.
+          </p>
+        </header>
+
+        <div class="plans">
+          <article class="plan">
+            <div class="plan__head">
+              <h3 class="plan__name">Starter</h3>
+              <p class="plan__for">For solo founders &amp; one-person teams</p>
+            </div>
+            <div class="plan__price">
+              <span class="plan__currency">$</span>
+              <span class="plan__amount">49</span>
+              <span class="plan__per">/mo</span>
+            </div>
+            <ul class="plan__feats">
+              <li>100 leads / month</li>
+              <li>Email channel only</li>
+              <li>1 inbox, 1 calendar</li>
+              <li>Community support</li>
+            </ul>
+            <a href="#" class="btn btn--ghost btn--full">Start free →</a>
+          </article>
+
+          <article class="plan plan--featured">
+            <div class="plan__ribbon">Most subscribed</div>
+            <div class="plan__head">
+              <h3 class="plan__name">Pro</h3>
+              <p class="plan__for">For growing sales teams (2–20)</p>
+            </div>
+            <div class="plan__price">
+              <span class="plan__currency">$</span>
+              <span class="plan__amount">149</span>
+              <span class="plan__per">/mo</span>
+            </div>
+            <ul class="plan__feats">
+              <li>1,000 leads / month</li>
+              <li>Email + LinkedIn + SMS</li>
+              <li>Unlimited inboxes &amp; calendars</li>
+              <li>CRM sync (Salesforce, HubSpot, Attio)</li>
+              <li>Custom scoring rubrics</li>
+              <li>Priority human support</li>
+            </ul>
+            <a href="#" class="btn btn--primary btn--full">Start 14-day trial →</a>
+          </article>
+
+          <article class="plan">
+            <div class="plan__head">
+              <h3 class="plan__name">Enterprise</h3>
+              <p class="plan__for">For sales orgs running global GTM</p>
+            </div>
+            <div class="plan__price plan__price--custom">
+              <span class="plan__amount">Talk to us</span>
+            </div>
+            <ul class="plan__feats">
+              <li>Unlimited leads</li>
+              <li>All channels &amp; languages</li>
+              <li>Dedicated AI fine-tuning</li>
+              <li>SSO, audit logs, SOC 2</li>
+              <li>Dedicated success manager</li>
+              <li>SLA &amp; on-call support</li>
+            </ul>
+            <a href="#" class="btn btn--ghost btn--full">Book a call →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         FAQ — Q&A interview style
+         ============================================ -->
+    <section class="faq">
+      <div class="section__wrap">
+        <header class="section__head">
+          <p class="eyebrow"><span class="eyebrow__num">№ 07</span> · Q&amp;A</p>
+          <h2 class="section__title">
+            The interview, <em>edited for clarity.</em>
+          </h2>
+        </header>
+
+        <dl class="qa">
+          <div class="qa__pair">
+            <dt><span class="qa__q">Q.</span> Will my leads know it's an AI?</dt>
+            <dd><span class="qa__a">A.</span> If you tell them — yes. If you don't — most won't. Closer writes in your voice, references real signals (their funding round, recent hire, the LinkedIn post they wrote last Tuesday), and books the meeting. We recommend disclosure on first reply. The law in some places requires it.</dd>
+          </div>
+          <div class="qa__pair">
+            <dt><span class="qa__q">Q.</span> What if it sends something stupid?</dt>
+            <dd><span class="qa__a">A.</span> Two safeguards. First, you can set "approval required" mode — Closer drafts, your team reviews before sending. Second, Closer has a confidence threshold. Below it, the message lands in your inbox, not the lead's. Default: 95%.</dd>
+          </div>
+          <div class="qa__pair">
+            <dt><span class="qa__q">Q.</span> Will it work with my CRM?</dt>
+            <dd><span class="qa__a">A.</span> Salesforce, HubSpot, Pipedrive, Attio, Folk, Close, and Airtable — native. Anything else: REST API or Zapier. Setup takes about three minutes.</dd>
+          </div>
+          <div class="qa__pair">
+            <dt><span class="qa__q">Q.</span> Can it replace my SDRs?</dt>
+            <dd><span class="qa__a">A.</span> Most teams use Closer to <em>amplify</em> SDRs, not replace them. The grind work — first-touch, qualification, follow-up — Closer handles. The interesting work — relationships, edge cases, complex deals — humans handle. Some teams have replaced SDRs entirely; that's a real outcome, but it's not what we push.</dd>
+          </div>
+          <div class="qa__pair">
+            <dt><span class="qa__q">Q.</span> What about deliverability?</dt>
+            <dd><span class="qa__a">A.</span> Closer uses your existing inbox (Gmail, Outlook). We don't blast — we send a few personalised messages per lead, paced to look human. Domain warmup, SPF, DKIM, DMARC — automated. Most customers see 60-70% open rates by week two.</dd>
+          </div>
+          <div class="qa__pair">
+            <dt><span class="qa__q">Q.</span> How do I cancel?</dt>
+            <dd><span class="qa__a">A.</span> Settings → Plan → Cancel. One click. No call, no retention specialist, no guilt trip. We'll send a goodbye email and keep your data for 30 days in case you change your mind.</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ============================================
+         CTA — late edition
+         ============================================ -->
+    <section class="cta">
+      <div class="section__wrap">
+        <p class="eyebrow eyebrow--center"><span class="eyebrow__num">№ 08</span> · Late edition</p>
+        <h2 class="cta__headline">
+          Start closing<br />
+          <em>on autopilot.</em>
+        </h2>
+        <p class="cta__lede">
+          Fourteen days, free. No credit card. If Closer doesn't book you a meeting in the first week, we'll buy you coffee.
+        </p>
+        <div class="cta__actions">
+          <a href="#" class="btn btn--primary btn--lg">Start free trial →</a>
+          <a href="#" class="btn btn--ghost btn--lg">Talk to a human</a>
+        </div>
+        <p class="cta__small">Used by 4,200+ sales teams · From Series A to F500</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================
+       FOOTER — colophon
+       ============================================ -->
+  <footer class="colophon" id="desk">
+    <div class="section__wrap">
+      <div class="colophon__masthead">
+        <span class="brand-mark">●</span>
+        <span class="brand-name">Closer</span>
+        <span class="brand-tag">— the daily for sales.</span>
+      </div>
+
+      <div class="colophon__grid">
+        <div>
+          <h6>Product</h6>
+          <ul>
+            <li><a href="#">Overview</a></li>
+            <li><a href="#">Integrations</a></li>
+            <li><a href="#">Changelog</a></li>
+            <li><a href="#">Security</a></li>
+            <li><a href="#">Status</a></li>
+          </ul>
+        </div>
+        <div>
+          <h6>Company</h6>
+          <ul>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Customers</a></li>
+            <li><a href="#">Careers</a> <span class="badge">3</span></li>
+            <li><a href="#">Press</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h6>The Desk</h6>
+          <ul>
+            <li><a href="#">Newsletter</a></li>
+            <li><a href="#">Sales playbooks</a></li>
+            <li><a href="#">Benchmarks 2026</a></li>
+            <li><a href="#">Podcast</a></li>
+            <li><a href="#">Community</a></li>
+          </ul>
+        </div>
+        <div>
+          <h6>Subscribe</h6>
+          <p class="colophon__sub">Once a week. The five sales numbers that mattered, and one short essay.</p>
+          <form class="colophon__form" onsubmit="event.preventDefault();">
+            <label class="visually-hidden" for="subscribe-email">Email address</label>
+            <input id="subscribe-email" name="email" type="email" placeholder="you@company.com" autocomplete="email" />
+            <button type="submit" aria-label="Subscribe">→</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="colophon__base">
+        <p>© 2026 Closer, Inc. · Made in San Francisco, with a 6-hour delay in São Paulo.</p>
+        <p class="colophon__links">
+          <a href="#">Privacy</a> · <a href="#">Terms</a> · <a href="#">DPA</a> · <a href="#">Cookies</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
